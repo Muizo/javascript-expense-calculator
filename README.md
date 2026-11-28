@@ -48,5 +48,5 @@ Through this project, I practised:
 
 ## Future Improvements
 - Allow users to enter expenses through a command-line interface.
-- Sace expenses to a JSON file. 
+- Save expenses to a JSON file. 
 - Generate more detailed spending reports.
